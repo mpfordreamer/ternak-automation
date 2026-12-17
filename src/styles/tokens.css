@@ -1,0 +1,19 @@
+:root {
+  --base-deep: #0F1115;
+  --base-mid: #161A20;
+  --base-soft: #1C2128;
+  --slate-warm: #6B7280;
+  --slate-readable: #949CA8;
+  --slate-light: #9CA3AF;
+  --graphite: #2A2E35;
+  --graphite-soft: #3D424A;
+  --ivory: #E5E7EB;
+  --ivory-muted: #C9CDD4;
+  --silver: #B0B8C4;
+  --panel-bg: rgba(22, 26, 32, 0.72);
+  --panel-bg-soft: rgba(22, 26, 32, 0.52);
+  --panel-border: rgba(156, 163, 175, 0.12);
+  --panel-border-strong: rgba(176, 184, 196, 0.22);
+  --silk-ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --container-max: 1120px;
+}
